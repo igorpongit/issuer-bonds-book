@@ -16,13 +16,7 @@
 - *Когда обязателен:* если Банк «А» планирует публичное размещение среди неограниченного круга инвесторов (через биржу, мобильное приложение или отделения банка) либо размещение среди более чем 500 квалифицированных инвесторов. Если выпуск размещается по закрытой подписке среди узкого круга крупных фондов — можно обойтись без проспекта, только Решением о выпуске.
 - *Что внутри:* подробное раскрытие информации о самом Банке «А» (финансовая отчётность, риски, структура собственности) и общие условия размещения, на основании которых инвесторы принимают решение о покупке.
 
-```mermaid
-flowchart LR
-    Doc1[Решение о выпуске<br/>Параметры, формулы купона,<br/>даты оферт и погашения] --> Reg{Регистрация выпуска<br/>в Банке России или на бирже}
-    Doc2[Проспект эмиссии<br/>Обязателен при публичной<br/>продаже на широкий рынок] --> Reg
-    Reg --> NSD[Присвоение ISIN и приём<br/>на хранение в НРД]
-    NSD --> ABS[Заведение карточки выпуска в АБС<br/>и постановка на внебаланс 90701]
-```
+![Эмиссионная документация: от решения о выпуске до карточки в АБС](https://mermaid.ink/img/eyJjb2RlIjogImZsb3djaGFydCBMUlxuICAgIERvYzFbXCLQoNC10YjQtdC90LjQtSDQviDQstGL0L_Rg9GB0LrQtTxici8-0J_QsNGA0LDQvNC10YLRgNGLLCDRhNC-0YDQvNGD0LvRiyDQutGD0L_QvtC90LAsPGJyLz7QtNCw0YLRiyDQvtGE0LXRgNGCINC4INC_0L7Qs9Cw0YjQtdC90LjRj1wiXSAtLT4gUmVne1wi0KDQtdCz0LjRgdGC0YDQsNGG0LjRjyDQstGL0L_Rg9GB0LrQsDxici8-0LIg0JHQsNC90LrQtSDQoNC-0YHRgdC40Lgg0LjQu9C4INC90LAg0LHQuNGA0LbQtVwifVxuICAgIERvYzJbXCLQn9GA0L7RgdC_0LXQutGCINGN0LzQuNGB0YHQuNC4PGJyLz7QntCx0Y_Qt9Cw0YLQtdC70LXQvSDQv9GA0Lgg0L_Rg9Cx0LvQuNGH0L3QvtC5PGJyLz7Qv9GA0L7QtNCw0LbQtSDQvdCwINGI0LjRgNC-0LrQuNC5INGA0YvQvdC-0LpcIl0gLS0-IFJlZ1xuICAgIFJlZyAtLT4gTlNEW1wi0J_RgNC40YHQstC-0LXQvdC40LUgSVNJTiDQuCDQv9GA0LjRkdC8PGJyLz7QvdCwINGF0YDQsNC90LXQvdC40LUg0LIg0J3QoNCUXCJdXG4gICAgTlNEIC0tPiBBQlNbXCLQl9Cw0LLQtdC00LXQvdC40LUg0LrQsNGA0YLQvtGH0LrQuCDQstGL0L_Rg9GB0LrQsCDQsiDQkNCR0KE8YnIvPtC4INC_0L7RgdGC0LDQvdC-0LLQutCwINC90LAg0LLQvdC10LHQsNC70LDQvdGBIDkwNzAxXCJdIiwgIm1lcm1haWQiOiB7InRoZW1lIjogImRlZmF1bHQifX0?type=png&bgColor=white)
 
 ## Точка старта
 
@@ -36,19 +30,7 @@ flowchart LR
 
 Банковская лицензия даёт право привлекать вклады и выдавать кредиты, но не даёт права торговать на бирже и хранить чужие ценные бумаги. Для этого нужны лицензии профессионального участника рынка ценных бумаг (профучастника): **брокерская** и **депозитарная**.
 
-```mermaid
-flowchart TD
-    Start([Банк «А» выпустил облигации<br/>и положил их на эмиссионный счёт в НРД]) --> Lic{Какие лицензии<br/>есть у Банка «А»?}
-    Lic -->|Только банковская лицензия<br/>Лицензий профучастника НЕТ| NoLic[Модель 1: Классический банк<br/>Продажа только через внешний контур]
-    Lic -->|Банковская + Брокерская<br/>+ Депозитарная лицензии| FullLic[Модель 2: Универсальный банк-профучастник<br/>Внешний рынок + Внутрибанковский контур]
-    NoLic --> M1_1[Размещение на бирже через<br/>наёмного брокера-андеррайтера]
-    NoLic --> M1_2[Прямые внебиржевые сделки OTC<br/>с крупными инвесторами через НРД]
-    NoLic --> M1_3[Продажа в офисе / кассе с переводом<br/>бумаг во внешний депозитарий клиента]
-    FullLic --> M2_1[Самостоятельный выход на биржу<br/>как участник торгов НКЦ]
-    FullLic --> M2_2[Продажа своим клиентам<br/>в мобильном приложении банка]
-    FullLic --> M2_3[Продажа в офисе / кассе с зачислением<br/>на счёт депо внутри самого Банка «А»]
-    FullLic --> M2_4[Прямые сделки OTC и работа<br/>через внешних агентов]
-```
+![Лицензионная развилка: Модель 1 и Модель 2](https://mermaid.ink/img/eyJjb2RlIjogImZsb3djaGFydCBURFxuICAgIFN0YXJ0KFtcItCR0LDQvdC6IMKr0JDCuyDQstGL0L_Rg9GB0YLQuNC7INC-0LHQu9C40LPQsNGG0LjQuDxici8-0Lgg0L_QvtC70L7QttC40Lsg0LjRhSDQvdCwINGN0LzQuNGB0YHQuNC-0L3QvdGL0Lkg0YHRh9GR0YIg0LIg0J3QoNCUXCJdKSAtLT4gTGlje1wi0JrQsNC60LjQtSDQu9C40YbQtdC90LfQuNC4PGJyLz7QtdGB0YLRjCDRgyDQkdCw0L3QutCwIMKr0JDCuz9cIn1cbiAgICBMaWMgLS0-fFwi0KLQvtC70YzQutC-INCx0LDQvdC60L7QstGB0LrQsNGPINC70LjRhtC10L3Qt9C40Y88YnIvPtCb0LjRhtC10L3Qt9C40Lkg0L_RgNC-0YTRg9GH0LDRgdGC0L3QuNC60LAg0J3QldCiXCJ8IE5vTGljW1wi0JzQvtC00LXQu9GMIDE6INCa0LvQsNGB0YHQuNGH0LXRgdC60LjQuSDQsdCw0L3Qujxici8-0J_RgNC-0LTQsNC20LAg0YLQvtC70YzQutC-INGH0LXRgNC10Lcg0LLQvdC10YjQvdC40Lkg0LrQvtC90YLRg9GAXCJdXG4gICAgTGljIC0tPnxcItCR0LDQvdC60L7QstGB0LrQsNGPICsg0JHRgNC-0LrQtdGA0YHQutCw0Y88YnIvPisg0JTQtdC_0L7Qt9C40YLQsNGA0L3QsNGPINC70LjRhtC10L3Qt9C40LhcInwgRnVsbExpY1tcItCc0L7QtNC10LvRjCAyOiDQo9C90LjQstC10YDRgdCw0LvRjNC90YvQuSDQsdCw0L3Qui3Qv9GA0L7RhNGD0YfQsNGB0YLQvdC40Lo8YnIvPtCS0L3QtdGI0L3QuNC5INGA0YvQvdC-0LogKyDQktC90YPRgtGA0LjQsdCw0L3QutC-0LLRgdC60LjQuSDQutC-0L3RgtGD0YBcIl1cbiAgICBOb0xpYyAtLT4gTTFfMVtcItCg0LDQt9C80LXRidC10L3QuNC1INC90LAg0LHQuNGA0LbQtSDRh9C10YDQtdC3PGJyLz7QvdCw0ZHQvNC90L7Qs9C-INCx0YDQvtC60LXRgNCwLdCw0L3QtNC10YDRgNCw0LnRgtC10YDQsFwiXVxuICAgIE5vTGljIC0tPiBNMV8yW1wi0J_RgNGP0LzRi9C1INCy0L3QtdCx0LjRgNC20LXQstGL0LUg0YHQtNC10LvQutC4IE9UQzxici8-0YEg0LrRgNGD0L_QvdGL0LzQuCDQuNC90LLQtdGB0YLQvtGA0LDQvNC4INGH0LXRgNC10Lcg0J3QoNCUXCJdXG4gICAgTm9MaWMgLS0-IE0xXzNbXCLQn9GA0L7QtNCw0LbQsCDQsiDQvtGE0LjRgdC1IC8g0LrQsNGB0YHQtSDRgSDQv9C10YDQtdCy0L7QtNC-0Lw8YnIvPtCx0YPQvNCw0LMg0LLQviDQstC90LXRiNC90LjQuSDQtNC10L_QvtC30LjRgtCw0YDQuNC5INC60LvQuNC10L3RgtCwXCJdXG4gICAgRnVsbExpYyAtLT4gTTJfMVtcItCh0LDQvNC-0YHRgtC-0Y_RgtC10LvRjNC90YvQuSDQstGL0YXQvtC0INC90LAg0LHQuNGA0LbRgzxici8-0LrQsNC6INGD0YfQsNGB0YLQvdC40Log0YLQvtGA0LPQvtCyINCd0JrQplwiXVxuICAgIEZ1bGxMaWMgLS0-IE0yXzJbXCLQn9GA0L7QtNCw0LbQsCDRgdCy0L7QuNC8INC60LvQuNC10L3RgtCw0Lw8YnIvPtCyINC80L7QsdC40LvRjNC90L7QvCDQv9GA0LjQu9C-0LbQtdC90LjQuCDQsdCw0L3QutCwXCJdXG4gICAgRnVsbExpYyAtLT4gTTJfM1tcItCf0YDQvtC00LDQttCwINCyINC-0YTQuNGB0LUgLyDQutCw0YHRgdC1INGBINC30LDRh9C40YHQu9C10L3QuNC10Lw8YnIvPtC90LAg0YHRh9GR0YIg0LTQtdC_0L4g0LLQvdGD0YLRgNC4INGB0LDQvNC-0LPQviDQkdCw0L3QutCwIMKr0JDCu1wiXVxuICAgIEZ1bGxMaWMgLS0-IE0yXzRbXCLQn9GA0Y_QvNGL0LUg0YHQtNC10LvQutC4IE9UQyDQuCDRgNCw0LHQvtGC0LA8YnIvPtGH0LXRgNC10Lcg0LLQvdC10YjQvdC40YUg0LDQs9C10L3RgtC-0LJcIl0iLCAibWVybWFpZCI6IHsidGhlbWUiOiAiZGVmYXVsdCJ9fQ?type=png&bgColor=white)
 
 ## Шаг 2. Если у Банка «А» НЕТ лицензий профучастника (Модель 1)
 
@@ -111,21 +93,7 @@ flowchart TD
 
 ## Сводная карта: кто участвует в каждом канале продаж
 
-```mermaid
-flowchart LR
-    subgraph Канал_1 [1. Биржа напрямую]
-        C1_A[Трейдер Банка А] --> C1_B[НКЦ / Мосбиржа] --> C1_C[Корсчёт Банка А]
-    end
-    subgraph Канал_2 [2. Через андеррайтера]
-        C2_A[Биржа / Инвесторы] --> C2_B[Счёт брокера-агента] --> C2_C[Корсчёт Банка А<br/>за вычетом комиссии]
-    end
-    subgraph Канал_3 [3. Приложение банка]
-        C3_A[Брокерский счёт клиента<br/>внутри Банка А] --> C3_B[Собственный счёт Банка А<br/>внутри одной АБС]
-    end
-    subgraph Канал_4 [4. Офис / Касса]
-        C4_A[Касса / Текущий счёт] --> C4_B[Буфер ожидания<br/>поставки бумаги] --> C4_C[Собственный счёт Банка А]
-    end
-```
+![Сводная карта каналов продаж](https://mermaid.ink/img/eyJjb2RlIjogImZsb3djaGFydCBMUlxuICAgIHN1YmdyYXBoIENIMSBbXCIxLiDQkdC40YDQttCwINC90LDQv9GA0Y_QvNGD0Y5cIl1cbiAgICAgICAgQzFfQVtcItCi0YDQtdC50LTQtdGAINCR0LDQvdC60LAg0JBcIl0gLS0-IEMxX0JbXCLQndCa0KYgLyDQnNC-0YHQsdC40YDQttCwXCJdIC0tPiBDMV9DW1wi0JrQvtGA0YHRh9GR0YIg0JHQsNC90LrQsCDQkFwiXVxuICAgIGVuZFxuICAgIHN1YmdyYXBoIENIMiBbXCIyLiDQp9C10YDQtdC3INCw0L3QtNC10YDRgNCw0LnRgtC10YDQsFwiXVxuICAgICAgICBDMl9BW1wi0JHQuNGA0LbQsCAvINCY0L3QstC10YHRgtC-0YDRi1wiXSAtLT4gQzJfQltcItCh0YfRkdGCINCx0YDQvtC60LXRgNCwLdCw0LPQtdC90YLQsFwiXSAtLT4gQzJfQ1tcItCa0L7RgNGB0YfRkdGCINCR0LDQvdC60LAg0JA8YnIvPtC30LAg0LLRi9GH0LXRgtC-0Lwg0LrQvtC80LjRgdGB0LjQuFwiXVxuICAgIGVuZFxuICAgIHN1YmdyYXBoIENIMyBbXCIzLiDQn9GA0LjQu9C-0LbQtdC90LjQtSDQsdCw0L3QutCwXCJdXG4gICAgICAgIEMzX0FbXCLQkdGA0L7QutC10YDRgdC60LjQuSDRgdGH0ZHRgiDQutC70LjQtdC90YLQsDxici8-0LLQvdGD0YLRgNC4INCR0LDQvdC60LAg0JBcIl0gLS0-IEMzX0JbXCLQodC-0LHRgdGC0LLQtdC90L3Ri9C5INGB0YfRkdGCINCR0LDQvdC60LAg0JA8YnIvPtCy0L3Rg9GC0YDQuCDQvtC00L3QvtC5INCQ0JHQoVwiXVxuICAgIGVuZFxuICAgIHN1YmdyYXBoIENINCBbXCI0LiDQntGE0LjRgSAvINCa0LDRgdGB0LBcIl1cbiAgICAgICAgQzRfQVtcItCa0LDRgdGB0LAgLyDQotC10LrRg9GJ0LjQuSDRgdGH0ZHRglwiXSAtLT4gQzRfQltcItCR0YPRhNC10YAg0L7QttC40LTQsNC90LjRjzxici8-0L_QvtGB0YLQsNCy0LrQuCDQsdGD0LzQsNCz0LhcIl0gLS0-IEM0X0NbXCLQodC-0LHRgdGC0LLQtdC90L3Ri9C5INGB0YfRkdGCINCR0LDQvdC60LAg0JBcIl1cbiAgICBlbmQiLCAibWVybWFpZCI6IHsidGhlbWUiOiAiZGVmYXVsdCJ9fQ?type=png&bgColor=white)
 
 | Канал продаж | Нужна ли брокерская / депозитарная лицензия | Откуда приходят деньги в Банк «А» | Куда уходит облигация | Главная точка разрыва во времени |
 |---|---|---|---|---|
